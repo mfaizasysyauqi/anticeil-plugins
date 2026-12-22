@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "anticeil": {
+      "command": "npx",
+      "args": ["-y", "@anticeil/mcp"],
+      "env_vars": [
+        "ANTICEIL_API_KEY",
+        "ANTICEIL_BASE_URL",
+        "ANTICEIL_FLOW_URL",
+        "ANTICEIL_FLOW_API_KEY",
+        "ANTICEIL_PROJECT_ID"
+      ]
+    }
+  }
+}
