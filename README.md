@@ -15,8 +15,6 @@ plugins/anticeil/
 
 ## Menambah ke Codex
 
-> Sementara dipin ke `@anticeil/mcp@1.0.0`: versi 1.1.0 di npm rusak (shebang ganda di `dist/index.js` sehingga gagal start). Setelah `1.2.0` dipublish dari `anticeil-mcp`, naikkan pin-nya.
-
 ```bash
 codex plugin marketplace add anticeil/anticeil-plugins
 codex plugin marketplace list
