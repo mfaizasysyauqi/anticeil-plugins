@@ -52,7 +52,7 @@ Server MCP dijalankan terpisah, jadi environment ini di-set untuk proses server 
 | `ANTICEIL_FLOW_API_KEY` | Tidak | Default sama dengan `ANTICEIL_API_KEY` |
 | `ANTICEIL_PROJECT_ID` | Tidak | Project Flow default |
 
-Server HTTP hanya bind ke `127.0.0.1` secara default. Kalau ingin menambah auth bearer lokal, set `MCP_HTTP_AUTH_TOKEN` saat menjalankan server.
+Server HTTP hanya bind ke `127.0.0.1` secara default. Plugin mendeklarasikan auth `api_key` dengan skema `bearer`, jadi saat menghubungkan server di Codex kamu diminta memasukkan token. Kalau server dijalankan dengan `MCP_HTTP_AUTH_TOKEN`, masukkan nilai yang sama; kalau tidak, token apa pun diterima.
 
 ## Checklist uji lokal
 

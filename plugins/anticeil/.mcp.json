@@ -5,7 +5,7 @@
       "url": "http://127.0.0.1:3333/mcp",
       "extensions": {
         "com.openai": {
-          "auth": { "type": "none" }
+          "auth": { "type": "api_key", "headerScheme": "bearer" }
         }
       }
     }
