@@ -2,10 +2,16 @@
   "mcpServers": {
     "anticeil": {
       "type": "http",
-      "url": "http://127.0.0.1:3000/mcp",
+      "url": "https://app.anticeil.com/api/mcp",
       "extensions": {
         "com.openai": {
-          "auth": { "type": "api_key", "headerScheme": "bearer" }
+          "auth": {
+            "type": "oauth",
+            "authorizationUrl": "https://app.anticeil.com/api/v1/mcp/oauth/authorize",
+            "tokenUrl": "https://app.anticeil.com/api/v1/mcp/oauth/token",
+            "registrationUrl": "https://app.anticeil.com/api/v1/mcp/oauth/register",
+            "client": { "mode": "dcr" }
+          }
         }
       }
     }
