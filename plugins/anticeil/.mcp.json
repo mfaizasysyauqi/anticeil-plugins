@@ -2,7 +2,7 @@
   "mcpServers": {
     "anticeil": {
       "command": "npx",
-      "args": ["-y", "@anticeil/mcp@1.2.0"],
+      "args": ["-y", "--prefer-offline", "@anticeil/mcp@1.2.0"],
       "env_vars": [
         "ANTICEIL_API_KEY",
         "ANTICEIL_BASE_URL",
