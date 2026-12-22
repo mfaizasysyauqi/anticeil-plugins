@@ -1,15 +1,8 @@
 {
   "mcpServers": {
     "anticeil": {
-      "command": "npx",
-      "args": ["-y", "--prefer-offline", "@anticeil/mcp@1.2.0"],
-      "env_vars": [
-        "ANTICEIL_API_KEY",
-        "ANTICEIL_BASE_URL",
-        "ANTICEIL_FLOW_URL",
-        "ANTICEIL_FLOW_API_KEY",
-        "ANTICEIL_PROJECT_ID"
-      ]
+      "type": "http",
+      "url": "http://127.0.0.1:3333/mcp"
     }
   }
 }
