@@ -2,7 +2,7 @@
   "mcpServers": {
     "anticeil": {
       "type": "http",
-      "url": "http://127.0.0.1:3333/mcp",
+      "url": "http://127.0.0.1:3000/mcp",
       "extensions": {
         "com.openai": {
           "auth": { "type": "api_key", "headerScheme": "bearer" }
